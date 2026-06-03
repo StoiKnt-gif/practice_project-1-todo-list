@@ -1,0 +1,28 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.container{
+    width: 95vw;
+    margin: 5px auto;
+}
+.todoindex{
+    display: grid;
+    grid-template-columns: 10vw 70vw 10vw;
+    width: 95vw;
+}
+.todo{
+    display: grid;
+    grid-template-columns: 10vw 70vw 10vw;
+    width: 95vw;
+}
+.time{
+    justify-self: center;
+}
+.task{
+    justify-self: center;
+}
+.check{
+    justify-self: center;
+}
