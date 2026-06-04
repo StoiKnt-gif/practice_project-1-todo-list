@@ -1,21 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap');
 *{
     margin: 0;
     padding: 0;
 }
+body{
+      font-family: "Google Sans", sans-serif;
+
+}
 
 .container{
-    width: 95vw;
+    max-width: 95vw;
+    width: 100%;
     margin: 5px auto;
+    padding: 7px;
+    border: 3px solid black;
 }
 .todoindex{
     display: grid;
-    grid-template-columns: 10vw 70vw 10vw;
-    width: 95vw;
+    grid-template-columns: 15vw 70vw 10vw;
+    padding: 7px;
+    margin: 5px auto;
+
+}
+.spear{
+    height: 4px;
+    background-color: black;
+    width: 100%;
+    margin-bottom: 9px;
 }
 .todo{
+
     display: grid;
-    grid-template-columns: 10vw 70vw 10vw;
-    width: 95vw;
+    grid-template-columns: 15vw 70vw 10vw;
+    max-width: 95vw;
+    width: 100%;
+    margin: 9px 0 9px 0;;
 }
 .time{
     justify-self: center;
